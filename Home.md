@@ -1,2 +1,6 @@
-Welcome to the FIEVel wiki!
+FIEVel is a Fast, InExpensive Velocimeter based on an optical mouse sensor. Optical mice use a low-resolution image sensor to capture pictures of your desk thousands of times per second. These images are cross-correlated to yield displacements which are sent back to your computer, subsequently moving your on-screen cursor.
+
+FIEVel adapts an ADNS3080 mouse sensor to image tracer particles within the bulk of a fluid by applying basic principles of Particle Image Velocimetry (PIV), a standard technique in fluid velocity measurement. This includes the addition of a specialized lens system, a laser to illuminate the measurement region, and a dedicated microcontroller to receive displacement data and communicate with your computer. This system can be used for 2-component velocimetry measurements at up to 6-bit resolution and 6600Hz sample rate, allowing for applications ranging from basic flow measurement for education and industry to research-grade resolution of turbulence spectra.
+
+This user guide will describe the physical assembly and manufacturing steps involved in building FIEVel, instructions for programming and receiving data from the microcontroller, and techniques for spatial calibration.
 
