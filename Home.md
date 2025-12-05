@@ -1,4 +1,4 @@
-# Build guide sections
+# Build guide index
 This guide will describe the physical assembly and manufacturing steps involved in building FIEVel, instructions for programming and receiving data from the microcontroller, and techniques for spatial calibration.
 
 See the Pages panel to the right to navigate the build guide, or select sections linked here:
